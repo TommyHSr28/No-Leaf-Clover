@@ -1,0 +1,10 @@
+title: No Leaf Clover
+subtitle: Youth sports, parenting, and coaching
+url: https://tommyhsr28.github.io
+baseurl: /No-Leaf-Clover
+markdown: kramdown
+permalink: /:categories/:title/
+future: false
+exclude:
+  - .github
+  - README.md

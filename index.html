@@ -1,0 +1,33 @@
+---
+layout: default
+title: Youth sports, from every side of the field
+description: Stories and practical ideas for kids playing youth sports and the parents who coach them.
+---
+<section class="hero">
+  <p class="eyebrow">The game is bigger than the scoreboard</p>
+  <h1>Youth sports, from every side of the field.</h1>
+  <p class="hero-copy">A blog about kids playing the game, parents coaching it, and helping young athletes enjoy the journey—one practice, one season, one small win at a time.</p>
+  <div class="pill-row" aria-label="Blog topics">
+    <span class="pill">Kids in the game</span>
+    <span class="pill">Parents on the sideline</span>
+    <span class="pill">Coaching with care</span>
+  </div>
+</section>
+<section id="latest" aria-labelledby="latest-heading">
+  <div class="section-heading">
+    <div><p class="eyebrow">Ideas for the season</p><h2 id="latest-heading">From the sideline</h2></div>
+    <p>Good sports are about more than winning.</p>
+  </div>
+  <div class="post-grid">
+    {% for post in site.posts %}
+      <a class="post-card" href="{{ post.url | relative_url }}">
+        <p class="post-category">{{ post.categories | first | replace: '-', ' ' }}</p>
+        <h3>{{ post.title }}</h3>
+        <p>{{ post.description }}</p>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+<section class="about-note">
+  <strong>A good place to start:</strong> let kids own the game, make room for learning, and remember that the car ride home can wait until everyone has had a chance to breathe.
+</section>
